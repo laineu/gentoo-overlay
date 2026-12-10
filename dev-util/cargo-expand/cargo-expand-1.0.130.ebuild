@@ -9,11 +9,11 @@ CRATES="
 	adler2@2.0.1
 	aho-corasick@1.1.5
 	ansi_colours@1.2.3
-	anstream@1.0.0
-	anstyle-parse@1.0.0
-	anstyle-query@1.1.5
-	anstyle-wincon@3.0.11
-	anstyle@1.0.14
+	anstream@1.0.1
+	anstyle-parse@1.0.1
+	anstyle-query@1.1.6
+	anstyle-wincon@3.0.12
+	anstyle@1.0.15
 	anyhow@1.0.105
 	autocfg@1.5.1
 	base64@0.23.1
@@ -33,8 +33,8 @@ CRATES="
 	clap_derive@4.6.9
 	clap_lex@1.1.2
 	clircle@0.6.1
-	colorchoice@1.0.5
-	console@0.16.6
+	colorchoice@1.0.6
+	console@0.16.8
 	content_inspector@0.2.4
 	convert_case@0.10.0
 	core_detect@1.0.0
@@ -60,7 +60,7 @@ CRATES="
 	flate2@1.1.11
 	fnv@1.0.7
 	fs-err@3.3.2
-	getrandom@0.4.3
+	getrandom@0.4.4
 	globset@0.4.22
 	grep-cli@0.1.13
 	hashbrown@0.17.2
@@ -76,7 +76,7 @@ CRATES="
 	litrs@1.1.0
 	lock_api@0.4.14
 	log@0.4.35
-	memchr@2.8.3
+	memchr@2.8.4
 	miniz_oxide@0.9.1
 	minus@5.8.0
 	mio@1.2.5
@@ -95,7 +95,7 @@ CRATES="
 	proc-macro2@1.0.107
 	quick-xml@0.42.0
 	quote@1.0.47
-	r-efi@6.0.0
+	r-efi@7.2.0
 	redox_syscall@0.5.18
 	regex-automata@0.4.19
 	regex-syntax@0.8.12
@@ -108,9 +108,9 @@ CRATES="
 	same-file@1.0.6
 	scopeguard@1.2.0
 	semver@1.0.28
-	serde@1.0.229
-	serde_core@1.0.229
-	serde_derive@1.0.229
+	serde@1.0.230
+	serde_core@1.0.230
+	serde_derive@1.0.230
 	serde_spanned@1.1.3
 	serde_with@3.25.0
 	serde_with_macros@3.25.0
@@ -118,7 +118,7 @@ CRATES="
 	shell-words@1.1.1
 	shlex@2.0.1
 	signal-hook-mio@0.2.5
-	signal-hook-registry@1.4.8
+	signal-hook-registry@1.4.9
 	signal-hook@0.3.18
 	simd-adler32@0.3.10
 	simdutf8@0.1.5
@@ -145,7 +145,7 @@ CRATES="
 	toml_writer@1.2.0+spec-1.1.0
 	toolchain_find@0.5.1
 	unicode-ident@1.0.27
-	unicode-segmentation@1.13.3
+	unicode-segmentation@1.14.0
 	unicode-width@0.2.3
 	unsafe-libyaml@0.2.11
 	utf8parse@0.2.2
@@ -158,8 +158,10 @@ CRATES="
 	windows-core@0.56.0
 	windows-implement@0.56.0
 	windows-interface@0.56.0
+	windows-link@0.101.0
 	windows-link@0.2.1
 	windows-result@0.1.2
+	windows-sys@0.101.0
 	windows-sys@0.61.2
 	windows-targets@0.52.6
 	windows@0.56.0
