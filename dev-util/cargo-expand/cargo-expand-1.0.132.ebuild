@@ -7,6 +7,7 @@ EAPI=8
 
 CRATES="
 	adler2@2.0.1
+	adler32furious@0.1.2
 	aho-corasick@1.1.5
 	ansi_colours@1.2.3
 	anstream@1.0.1
@@ -15,7 +16,7 @@ CRATES="
 	anstyle-wincon@3.0.12
 	anstyle@1.0.15
 	anyhow@1.0.105
-	autocfg@1.5.1
+	autocfg@1.5.2
 	base64@0.23.1
 	bat@0.27.0
 	bincode@1.3.3
@@ -24,7 +25,7 @@ CRATES="
 	bitflags@2.13.2
 	bstr@1.14.0
 	bytemuck@1.25.2
-	bytesize@2.7.0
+	bytesize@2.9.0
 	cargo-subcommand-metadata@0.1.0
 	cfg-if@1.0.5
 	clap-cargo@0.19.1
@@ -57,9 +58,9 @@ CRATES="
 	errno@0.3.15
 	fancy-regex@0.16.2
 	fastrand@2.5.0
-	flate2@1.1.11
+	flate2@1.2.0
 	fnv@1.0.7
-	fs-err@3.3.2
+	fs-err@3.3.3
 	getrandom@0.4.4
 	globset@0.4.22
 	grep-cli@0.1.13
@@ -67,19 +68,19 @@ CRATES="
 	heck@0.5.0
 	home@0.5.12
 	ident_case@1.0.1
-	indexmap@2.14.2
+	indexmap@2.15.0
 	is_terminal_polyfill@1.70.2
 	itertools@0.14.0
 	itoa@1.0.19
-	libc@0.2.191
+	libc@0.2.192
 	linux-raw-sys@0.12.1
 	litrs@1.1.0
 	lock_api@0.4.14
 	log@0.4.35
 	memchr@2.8.4
 	miniz_oxide@0.9.1
-	minus@5.8.0
-	mio@1.2.5
+	minus@5.9.0
+	mio@1.2.6
 	multiversion_no_op@1.0.0
 	nu-ansi-term@0.50.3
 	num-conv@0.2.2
@@ -88,11 +89,11 @@ CRATES="
 	parking_lot@0.12.5
 	parking_lot_core@0.9.12
 	path_abs@0.5.1
-	plist@1.10.5
+	plist@1.11.0
 	powerfmt@0.2.1
 	prettyplease@0.2.37
-	prettyplease@0.3.0
-	proc-macro2@1.0.107
+	prettyplease@0.3.2
+	proc-macro2@1.0.113
 	quick-xml@0.42.0
 	quote@1.0.47
 	r-efi@7.2.0
@@ -102,7 +103,7 @@ CRATES="
 	regex@1.13.2
 	rgb@0.8.53
 	rustc_version@0.4.1
-	rustix@1.1.6
+	rustix@1.1.7
 	rustversion@1.0.23
 	ryu@1.0.23
 	same-file@1.0.6
@@ -122,20 +123,21 @@ CRATES="
 	signal-hook@0.3.18
 	simd-adler32@0.3.10
 	simdutf8@0.1.5
-	smallvec@1.16.6
+	sirocco@0.4.3
+	smallvec@1.16.7
 	std_prelude@0.2.12
 	strsim@0.11.1
 	syn-select-next@0.4.0-alpha.1
 	syn@2.0.119
-	syn@3.0.10
+	syn@3.0.12
 	syntect@5.3.0
 	tempfile@3.27.0
 	termcolor@1.4.1
 	terminal-colorsaurus@1.0.3
 	terminal-trx@0.2.6
 	textwrap@0.16.4
-	thiserror-impl@2.0.21
-	thiserror@2.0.21
+	thiserror-impl@2.0.26
+	thiserror@2.0.26
 	time-core@0.1.9
 	time-macros@0.2.32
 	time@0.3.55
@@ -175,7 +177,7 @@ CRATES="
 	windows_x86_64_msvc@0.52.6
 	winnow@1.0.5
 	xterm-color@1.0.2
-	zlib-rs@0.6.9
+	zlib-rs@0.6.10
 "
 
 RUST_MIN_VER="1.96.0"
